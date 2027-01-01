@@ -13,7 +13,7 @@
 ---
 <div align="center">
 
-<img src="./system-notification.(1)svg" width="850" alt="System notification: player Abhishek" />
+<img src="./system-notification(1).svg" width="850" alt="System notification: player Abhishek" />
 
 <br/><br/>
 
