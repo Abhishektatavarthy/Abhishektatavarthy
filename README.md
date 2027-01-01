@@ -11,23 +11,46 @@
 </div>
 
 ---
+<div align="center">
 
-## 🟣 [ SYSTEM WINDOW ]
+<table>
+<tr>
+<td align="center" width="600">
 
-> Welcome, Player.
->
-> Your curiosity has exceeded the recommended limits.
-> New quests have been assigned.
+<h2>⚠️ SYSTEM NOTIFICATION ⚠️</h2>
 
-🧪 **Class:** Chemistry Student  
-⚛️ **Specialisation:** Quantum Computing & Computational Science  
-💻 **Current Mission:** Vibe coding cutting-edge quantum software into existence  
-📚 **Training:** Rust, Blood, Python, HTML  
-🎯 **Objective:** Turning scientific ideas into working projects.
+<img src="https://img.shields.io/badge/PLAYER%20IDENTIFIED-ABHISHEK-A855F7?style=for-the-badge&labelColor=0D001A" />
 
-😄 **Pronouns:** He/Him
+<br/><br/>
 
----
+**「 PLAYER INFORMATION 」**
+
+━━━━━━━━━━━━━━━━━━━━
+
+🧪 **CLASS:** Chemistry Student
+
+⚛️ **SPECIALISATION:** Quantum Computing
+
+💻 **INTERESTS:** AI · Computational Chemistry · Scientific Simulations
+
+🔭 **CURRENT MISSION:** Vibe coding cutting-edge quantum software into existence
+
+🌱 **TRAINING:** Rust · Python · HTML · Blood
+
+😄 **PRONOUNS:** He / Him
+
+━━━━━━━━━━━━━━━━━━━━
+
+<sub>NEW QUESTS DETECTED...</sub>
+
+<sub>THE PLAYER'S JOURNEY HAS BEGUN.</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+```
 
 ## ⚔️ [ SKILL INVENTORY ]
 
