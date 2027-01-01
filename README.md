@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Abhishektatavarthy">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=698&text=Hello!%20I'm%20Abhishek" alt="Hello! I&#39;m Abhishek" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=8B5CF6&fontSize=54&height=90&width=698&text=Hello!%20I'm%20Abhishek" alt="Hello! I&#39;m Abhishek" />
   </a>
 </p>
 🚀 About Me
