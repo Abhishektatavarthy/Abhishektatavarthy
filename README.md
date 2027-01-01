@@ -8,6 +8,7 @@
 🔭  I'm currently working on Vibe coding cutting edge Quantum software into existence  
 🌱  I'm currently learning Rust, Blood, python, HTML  
 😄  Pronouns: He/Him
+
 🛠️ Tech Stack
 <p align="left">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
