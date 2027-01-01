@@ -11,38 +11,11 @@
 </div>
 
 ---
-
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="650">
-
-<h2>⚠️ SYSTEM NOTIFICATION ⚠️</h2>
-
-<img src="https://img.shields.io/badge/PLAYER_IDENTIFIED-ABHISHEK-A855F7?style=for-the-badge&labelColor=0D001A" />
+<img src="./system-notification.svg" width="850" alt="System notification: player Abhishek" />
 
 <br/><br/>
-
-<h3>「 PLAYER INFORMATION 」</h3>
-
-━━━━━━━━━━━━━━━━━━━━
-
-🧪 **CLASS:** Chemistry Student
-
-⚛️ **SPECIALISATION:** Quantum Computing
-
-💻 **INTERESTS:** AI · Computational Chemistry · Scientific Simulations
-
-🔭 **CURRENT MISSION:** Vibe coding cutting-edge quantum software into existence
-
-🌱 **TRAINING:** Rust · Python · HTML · Blood
-
-😄 **PRONOUNS:** He / Him
-
-━━━━━━━━━━━━━━━━━━━━
-
-<br/>
 
 <sub>NEW QUESTS DETECTED...</sub>
 
@@ -50,13 +23,7 @@
 
 <sub>THE PLAYER'S JOURNEY HAS BEGUN.</sub>
 
-</td>
-</tr>
-</table>
-
 </div>
-
----
 
 ## ⚔️ [ SKILL INVENTORY ]
 
@@ -78,7 +45,7 @@
 
 <img src="https://img.shields.io/badge/QUEST_03-AI_&_SCIENTIFIC_COMPUTING-A855F7?style=for-the-badge&labelColor=0D001A" />
 
-<img src="https://img.shields.io/badge/QUEST_04-MASTER_RUST-6D28D9?style=for-the-badge&labelColor=0D001A" />
+<img src="https://img.shields.io/badge/QUEST_04-THEORETICAL_CHEMISTRY-6D28D9?style=for-the-badge&labelColor=0D001A" />
 
 <img src="https://img.shields.io/badge/QUEST_05-BUILD_THE_UNEXPECTED-9333EA?style=for-the-badge&labelColor=0D001A" />
 
